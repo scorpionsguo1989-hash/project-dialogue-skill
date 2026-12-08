@@ -1,0 +1,26 @@
+{
+  "name": "project-dialogue-skill",
+  "description": "Battle-tested project dialogue skill (EN + ZH) inspired by Lauren Tan (@poteto) with V1.1 production field patches.",
+  "owner": {
+    "name": "scorpionsguo1989-hash"
+  },
+  "plugins": [
+    {
+      "name": "project-dialogue",
+      "description": "26-line progressive-disclosure agent skill + 12 on-demand project dialogue scenarios (V1.1 production-hardened, EN & ZH).",
+      "version": "1.1.0",
+      "source": "./",
+      "author": {
+        "name": "scorpionsguo1989-hash"
+      },
+      "keywords": [
+        "skills",
+        "poteto",
+        "pstack",
+        "verification",
+        "debugging",
+        "workflow"
+      ]
+    }
+  ]
+}

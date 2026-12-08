@@ -1,0 +1,22 @@
+{
+  "name": "project-dialogue",
+  "description": "A battle-tested 26-line progressive-disclosure agent skill inspired by Lauren Tan (@poteto): frame goals, verify anomalies against primary evidence, benchmark speedups cleanly, and codify repeat fixes across Claude Code, Codex, Antigravity, and Kimi Code.",
+  "version": "1.1.0",
+  "author": {
+    "name": "scorpionsguo1989-hash"
+  },
+  "homepage": "https://scorpionsguo1989-hash.github.io/project-dialogue-skill/",
+  "repository": "https://github.com/scorpionsguo1989-hash/project-dialogue-skill",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "poteto",
+    "pstack",
+    "workflow",
+    "verification",
+    "prompting"
+  ]
+}
